@@ -10,20 +10,38 @@ You can find out more about our programming and offerings on our website: [https
 
 [Meet our team](https://yalelibrarystatlab.github.io/statlab/about/team/) of consultants! 
 
-## Research Guides
+## 📚 Research Guides
 
-Our research guides are practical, code-forward guides that aim to help our readers get started with a new method, through the use of examples in multiple languages (e.g. R, Python, Julia, Stata), and helpful FAQs. 
+Our [research guides](https://yalelibrarystatlab.github.io/statlab/research-guides/) are practical, code-forward introductions to new methods, with examples in multiple languages (e.g. R, Python, Julia, Stata) and helpful FAQs. A few examples:
 
-Check out our research guides [here](https://yalelibrarystatlab.github.io/statlab/research-guides/), where you can learn about everything from [ordinary least squares regression](https://yalelibrarystatlab.github.io/statlab/guides/olsregression/): 
+<table>
+  <tr>
+    <th width="26%" align="center">Ordinary Least Squares</th>
+    <th width="37%" align="center">Mixed-Effects Models</th>
+    <th width="37%" align="center">Causal Inference</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://yalelibrarystatlab.github.io/statlab/guides/olsregression/">
+        <img width="100%" alt="Scatterplot with a fitted regression line" src="https://github.com/user-attachments/assets/e14c1393-2f82-4f9b-953f-ba4318744909" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://yalelibrarystatlab.github.io/statlab/guides/mixed-effects-models/">
+        <img width="100%" alt="Example plot from the mixed-effects models guide" src="https://github.com/user-attachments/assets/d23d7c12-ecc8-4c20-8c3e-97c15e406510" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://yalelibrarystatlab.github.io/statlab/guides/synthetic-control/">
+        <img width="100%" alt="Example plot from the synthetic control guide" src="https://github.com/user-attachments/assets/923bd8cb-b8a3-4f04-8f14-1e61181b584e" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<img width="420" height="420" alt="plot_bestline" src="https://github.com/user-attachments/assets/e14c1393-2f82-4f9b-953f-ba4318744909" />
+<p align="center">
+  <a href="https://yalelibrarystatlab.github.io/statlab/research-guides/"><b>Browse all research guides →</b></a>
+</p>
 
-to [mixed-effects models](https://yalelibrarystatlab.github.io/statlab/guides/mixed-effects-models/)
-
-<img width="420" height="300" alt="mixed-models" src="https://github.com/user-attachments/assets/d23d7c12-ecc8-4c20-8c3e-97c15e406510" />
-
-to [causal inference](https://yalelibrarystatlab.github.io/statlab/guides/synthetic-control/) 
-
-<img width="420" height="300" alt="synthetic" src="https://github.com/user-attachments/assets/923bd8cb-b8a3-4f04-8f14-1e61181b584e" />
-
-**Is there a guide you think we're missing? Let us know! You can contact the statlab at our email: [statlab@yale.edu](mailto:statlab@yale.edu)
+> [!TIP]
+> **Is there a guide you think we're missing?** Let us know at [statlab@yale.edu](mailto:statlab@yale.edu)!
